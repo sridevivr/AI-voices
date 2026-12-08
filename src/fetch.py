@@ -26,7 +26,7 @@ from bs4 import BeautifulSoup
 
 from .config import BACKFILL_DAYS, RAW_DIR, SOURCES, SOURCES_BY_ID, now_utc, window_start
 from .feeds import (html_to_text, list_feed, list_latentspace_archive,
-                    list_substack_archive, list_tunguz_archive)
+                    list_substack_archive, list_tunguz_archive, looks_paywalled)
 from .hn import fetch_thread, is_relevant, list_ask_hn
 from .http_client import PoliteSession
 from . import bluesky
@@ -137,9 +137,30 @@ def fetch_latentspace(since):
     return w
 
 
+def fetch_substack_rss(src_id, since, w, s):
+    """Fallback when Substack refuses the archive API (it 403s some cloud machines, e.g. GitHub Actions):
+    the RSS feed has the latest ~20 posts with full text for free posts; paid previews are skipped."""
+    src = SOURCES_BY_ID[src_id]
+    for e in list_feed(s, src["feed"]):
+        if not e["date"] or e["date"] < since or w.exists(e["date"], e["url"]):
+            continue
+        if looks_paywalled(e["html"]):
+            w.paid_skipped += 1
+            continue
+        w.write(date=e["date"], url=e["url"], title=e["title"], text=html_to_text(e["html"]),
+                author=e["author"] or src.get("author", ""), kind="post")
+    return w
+
+
 def fetch_substack(src_id, since):
     src, w, s = SOURCES_BY_ID[src_id], Writer(src_id), PoliteSession()
-    posts = list_substack_archive(s, src["site"], since)
+    try:
+        posts = list_substack_archive(s, src["site"], since)
+    except Exception as e:
+        print(f"  ! {src_id}: archive API refused ({e!r:.80}); using the RSS feed instead", file=sys.stderr)
+        w.paid_skipped = 0
+        w.via_rss = True
+        return fetch_substack_rss(src_id, since, w, s)
     free = [p for p in posts if p["audience"] == "everyone"]  # skip paid-only (decision 1)
     w.paid_skipped = len(posts) - len(free)
     for p in free:

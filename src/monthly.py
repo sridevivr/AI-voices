@@ -46,6 +46,8 @@ def fetch_recent(days: int) -> dict:
             try:
                 w = f.result()
                 summary[sid] = w.written + w.skipped
+                if getattr(w, "via_rss", False):
+                    summary[sid] = f"{summary[sid]} (via RSS)"
             except Exception as e:  # one source failing must not stop the month
                 summary[sid] = f"error: {repr(e)[:120]}"
             print(f"  fetched {sid}: {summary[sid]}", file=sys.stderr, flush=True)
@@ -140,6 +142,24 @@ def assign_themes(fids: list[int], yes: bool) -> tuple[int, float]:
 
 
 # ------------------------------------------------------------------ run
+def has_key() -> bool:
+    import os
+    from pathlib import Path
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+    return bool(os.environ.get("ANTHROPIC_API_KEY", "").strip())
+
+
+def fetch_problems(fetched: dict, big: list[str]) -> list[str]:
+    from .config import SOURCES_BY_ID
+    names = {k: v["name"] for k, v in SOURCES_BY_ID.items()}
+    out = []
+    for sid, v in sorted(fetched.items()):
+        if isinstance(v, str) and v.startswith("error"):
+            name = names.get(sid, sid)
+            tag = " **(one of the big six: trends for this month are less reliable)**" if name in big else ""
+            out.append(f"- {name} could not be fetched{tag}: {v[7:90]}")
+    return out
 def report_estimate(model: str) -> float:
     from . import insights
     from .synthesize import cost
@@ -148,14 +168,35 @@ def report_estimate(model: str) -> float:
                     False, model) for n in PAGE_REPORTS)
 
 
-def run(yes: bool, days: int = FETCH_DAYS, model: str = REPORT_MODEL):
+def days_to_fetch(minimum: int = FETCH_DAYS) -> int:
+    """At least `minimum` days, and always back to a few days before the newest finding on file, so a missed or
+    failed month leaves no gap."""
+    with FINDINGS_CSV.open(newline="") as f:
+        newest = max((r["date"][:10] for r in csv.DictReader(f) if r["date"]), default="")
+    if not newest:
+        return minimum
+    from datetime import date
+    gap = (now_utc().date() - date.fromisoformat(newest)).days + 3
+    return max(minimum, min(gap, WINDOW_DAYS))
+
+
+def run(yes: bool, days: int | None = None, model: str = REPORT_MODEL):
     from . import insights
     from .extract import BUDGET_TOTAL, collect, spent, submit
+    days = days or days_to_fetch()
     t0, spent0 = now_utc(), spent()
+    if yes and not has_key():
+        sys.exit("No ANTHROPIC_API_KEY: add it as a GitHub Actions secret (Settings -> Secrets and variables -> "
+                 "Actions), or in .env on the Mac. Nothing was fetched or paid.")
     since_win = (t0 - timedelta(days=WINDOW_DAYS)).date().isoformat()
     since_new = (t0 - timedelta(days=days)).date().isoformat()
     print(f"1/6 fetching posts since {since_new} (free)")
     fetched = fetch_recent(days)
+    from . import insights as _ins
+    big = json.loads(_ins.PACK.read_text())["trends"].get("big_sources", []) if _ins.PACK.exists() else []
+    problems = fetch_problems(fetched, big)
+    for pr in problems:
+        print("  WARNING " + pr[2:])
     items, us = new_units(since_new)
     est_extract = len(us) * EXTRACT_PER_UNIT
     est_assign = 0.002 * (len(us) * 9 / ASSIGN_BATCH + 1)   # ~9 findings per request, ~$0.002 per assign call
@@ -197,6 +238,7 @@ def run(yes: bool, days: int = FETCH_DAYS, model: str = REPORT_MODEL):
         f"${BUDGET_TOTAL:.0f}",
         f"- Reports rewritten with {model}: {', '.join(PAGE_REPORTS)}",
         f"- Fetch per source: " + ", ".join(f"{k} {v}" for k, v in sorted(fetched.items())), "",
+        "### Sources that failed this month", "", *(problems or ["- none"]), "",
         "### Checker notes (look at these before merging)", "", *(notes or ["- none"]), "",
         "Merging this pull request publishes the refreshed page on GitHub Pages.", ""]))
     print(LOG.read_text())
@@ -205,7 +247,7 @@ def run(yes: bool, days: int = FETCH_DAYS, model: str = REPORT_MODEL):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--yes", action="store_true", help="do the paid steps (default: free dry run)")
-    ap.add_argument("--days", type=int, default=FETCH_DAYS)
+    ap.add_argument("--days", type=int, default=None, help="override how far back to fetch (default: automatic)")
     ap.add_argument("--model", default=REPORT_MODEL, choices=["claude-opus-5-5", "claude-sonnet-5-5"])
     a = ap.parse_args()
     run(a.yes, a.days, a.model)
