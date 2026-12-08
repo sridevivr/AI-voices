@@ -188,3 +188,10 @@ Use `.venv/bin/python` (create with `python3 -m venv .venv && .venv/bin/pip inst
    `extract export` now refuses to overwrite findings.csv if it would drop rows added by monthly runs (--force to
    override). `validate()` flags "all five / every big source" wording. Hand fixes in replies.json do NOT survive a
    monthly rewrite: check the PR's checker notes.
+27. 2026-12-08: first scheduled monthly run (2026-12-03) FAILED, nothing charged: (a) no ANTHROPIC_API_KEY secret on
+   GitHub yet (owner setup pending); (b) Substack archive API 403s GitHub's machines (importai, garymarcus, zvi = big
+   six). Fixes: `fetch_substack` falls back to the RSS feed (`fetch_substack_rss`, paid previews skipped via
+   `looks_paywalled`; tested by forcing the fallback: zvi 20 posts, same item ids as the archive path); `monthly.run`
+   checks the key before fetching; failed sources listed in the PR body (big-six flagged); fetch window =
+   max(40 days, back to newest finding + 3 days) so a missed month leaves no gap. Unknown until a GitHub dry run:
+   whether Substack's RSS also refuses GitHub's machines.
