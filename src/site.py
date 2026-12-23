@@ -1372,7 +1372,11 @@ def standalone(body: str, p: dict) -> str:
         f"<meta name='twitter:image' content='{PAGES_URL}og.png'>"
         "<style>body{margin:0}[hidden]:not([hidden=until-found i]){display:none!important}img{max-width:100%}</style>"
         "</head><body>\n")
-    body = body.replace("<title>AI Voices 2026</title>", f"<title>{esc(title)}</title>", 1)
+    search = ("A reading page that sums up a year of public AI commentary in four tabbed reports: state of AI, debates, "
+              "trends and tools. Readers open sections and debates, see trend charts and follow each card to its sources. "
+              "Clean cards and charts in teal on light or dark; like an annual industry review or a newsletter digest.")
+    body = body.replace("<title>AI Voices 2026</title>",
+                        f"<title>{esc(title)}</title><meta name='claude:search' content='{esc(search)}'>", 1)
     body = body.replace('<meta name="description" content="', f'<meta name="description" content="{esc(desc)} ', 1)
     return head + body + "\n</body></html>\n"
 
