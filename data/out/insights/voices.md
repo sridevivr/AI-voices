@@ -2,7 +2,7 @@
 
 *Twenty voices shaped this year's AI commentary, from hands-on builders to money watchers, open-model researchers and critics. This guide shows where each one stands and why to follow them.*
 
-*Period: 2025-11-11 to 2026-11-14 · 30,139 findings from 20 sources · generated 2026-11-22 by `python -m src.insights write`. Numbers and tables come from code; text is Sonnet's; every link is a finding the text cites.*
+*Period: 2025-12-23 to 2026-12-23 · 28,537 findings from 20 sources · generated 2026-12-23 by `python -m src.insights write`. Numbers and tables come from code; text is Sonnet's; every link is a finding the text cites.*
 
 ## Key points
 
@@ -98,26 +98,26 @@ Positions are Sonnet's reading of the evidence, not the people's own labels.
 
 | Person | Findings | Mostly about | Via |
 |---|---|---|---|
-| Simon Willison | 1,829 | devtools & IDEs, coding agents, evals & testing | Simon Willison's Weblog, Bluesky |
-| Zvi Mowshowitz | 922 | safety & governance, evals & testing, consumer apps | Don't Worry About the Vase |
-| Tomasz Tunguz | 833 | business & markets, agents & orchestration, observability & cost | Tomasz Tunguz, Don't Worry About the Vase |
-| Ben Tossell | 713 | coding agents, agents & orchestration, productivity & knowledge work | Ben's Bites |
-| Ethan Mollick | 686 | research & capabilities, creative & media, productivity & knowledge work | Bluesky, One Useful Thing |
-| Nathan Lambert | 668 | model training & fine-tuning, local & open models, research & capabilities | Interconnects, Bluesky |
-| Gary Marcus | 538 | safety & governance, research & capabilities, business & markets | Marcus on AI, Bluesky |
-| Ed Zitron | 301 | business & markets, observability & cost, inference & infra | Bluesky |
-| Alberto Romero | 298 | productivity & knowledge work, safety & governance, consumer apps | The Algorithmic Bridge |
-| antirez | 216 | coding agents, local & open models, inference & infra | Bluesky, Simon Willison's Weblog |
-| Gergely Orosz | 202 | coding agents, productivity & knowledge work, devtools & IDEs | Bluesky, Tomasz Tunguz |
-| Emily M. Bender | 179 | safety & governance, research & capabilities, consumer apps | Bluesky |
-| swyx | 174 | agents & orchestration, coding agents, productivity & knowledge work | Latent Space, AINews (smol.ai) |
-| Sebastian Raschka | 127 | inference & infra, model training & fine-tuning, research & capabilities | Ahead of AI, Bluesky |
-| Mike Caulfield | 116 | productivity & knowledge work, education & learning, consumer apps | Bluesky |
-| swyx & Alessio Fanelli | 106 | research & capabilities, agents & orchestration, evals & testing | Latent Space |
-| Anil Dash | 97 | consumer apps, safety & governance, coding agents | Bluesky |
+| Simon Willison | 1,711 | devtools & IDEs, coding agents, safety & governance | Simon Willison's Weblog, Bluesky |
+| Zvi Mowshowitz | 865 | safety & governance, evals & testing, productivity & knowledge work | Don't Worry About the Vase |
+| Tomasz Tunguz | 845 | business & markets, agents & orchestration, observability & cost | Tomasz Tunguz, Don't Worry About the Vase |
+| Ethan Mollick | 702 | research & capabilities, creative & media, agents & orchestration | Bluesky, One Useful Thing |
+| Nathan Lambert | 650 | model training & fine-tuning, local & open models, coding agents | Interconnects, Bluesky |
+| Ben Tossell | 630 | coding agents, agents & orchestration, productivity & knowledge work | Ben's Bites |
+| Gary Marcus | 509 | safety & governance, research & capabilities, business & markets | Marcus on AI, Bluesky |
+| Ed Zitron | 277 | business & markets, observability & cost, inference & infra | Bluesky |
+| Alberto Romero | 274 | productivity & knowledge work, safety & governance, consumer apps | The Algorithmic Bridge |
+| antirez | 212 | coding agents, local & open models, inference & infra | Bluesky, Simon Willison's Weblog |
+| Gergely Orosz | 199 | coding agents, productivity & knowledge work, devtools & IDEs | Bluesky, Tomasz Tunguz |
+| swyx | 172 | agents & orchestration, coding agents, productivity & knowledge work | Latent Space, AINews (smol.ai) |
+| Emily M. Bender | 166 | safety & governance, research & capabilities, productivity & knowledge work | Bluesky |
+| Sebastian Raschka | 128 | inference & infra, local & open models, model training & fine-tuning | Ahead of AI, Bluesky |
+| swyx & Alessio Fanelli | 107 | research & capabilities, agents & orchestration, evals & testing | Latent Space |
+| Mike Caulfield | 107 | productivity & knowledge work, consumer apps, education & learning | Bluesky |
+| Anil Dash | 101 | consumer apps, safety & governance, coding agents | Bluesky |
+| Hamel Husain | 100 | evals & testing, coding agents, devtools & IDEs | Hamel Husain, AINews (smol.ai) |
 | Sayash Kapoor, Arvind Narayanan | 95 | evals & testing, safety & governance, research & capabilities | AI as Normal Technology |
-| Hamel Husain | 94 | evals & testing, coding agents, devtools & IDEs | Hamel Husain, AINews (smol.ai) |
-| hardmaru | 71 | research & capabilities, agents & orchestration, model training & fine-tuning | Bluesky |
+| emilymbender.bsky.social | 77 | safety & governance, productivity & knowledge work, research & capabilities | Bluesky |
 
 Counts reflect how much each source publishes and quotes, not influence.
 

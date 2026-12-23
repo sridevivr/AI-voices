@@ -1,113 +1,105 @@
-# The AI Tools Guide: What People Actually Used
+# The AI Tools and Habits People Actually Used This Year
 
-*What people actually used in the past year: everyday AI habits for writing, notes, meetings and analysis, plus the tools and techniques that make AI-built software work.*
+*From keeping your writing voice to running research agents and coding helpers, here is what people reported using and the habits that made it work.*
 
-*Period: 2025-11-11 to 2026-11-14 · 30,139 findings from 20 sources · generated 2026-11-22 by `python -m src.insights write`. Numbers and tables come from code; text is Sonnet's; every link is a finding the text cites.*
+*Period: 2025-12-23 to 2026-12-23 · 28,537 findings from 20 sources · generated 2026-12-23 by `python -m src.insights write`. Numbers and tables come from code; text is Sonnet's; every link is a finding the text cites.*
 
 ## Key points
 
-- **The best everyday uses start with your own material** People feed AI their own writing, emails, notes and meetings, so the answers fit them rather than sounding generic. ([Exponential View, 2026-03-05](https://www.exponentialview.co/p/how-i-think)) ([Bluesky, 2026-09-03](https://bsky.app/profile/emollick.bsky.social/post/3munds3sxrc2n)) ([AINews (smol.ai), 2026-04-13](https://news.smol.ai/issues/26-04-13-not-much/))
-- **AI works well as a critic and junior analyst** Users ask it to argue against their ideas, grade their drafts, or do spreadsheet work that is easy to check. ([One Useful Thing, 2026-02-18](https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the)) ([The Algorithmic Bridge, 2026-03-23](https://www.thealgorithmicbridge.com/p/the-one-thing-i-use-ai-for-that-actually)) ([Tomasz Tunguz, 2025-12-05](https://tomtunguz.com/agent-asana-inflection/))
-- **Private, on-device options exist for notes and transcription** Local transcription, offline note apps and home-run models let people keep sensitive audio and documents on their own devices. ([Ben's Bites, 2026-10-08](https://www.bensbites.com/p/text-is-so-2023)) ([Ben's Bites, 2025-12-09](https://www.bensbites.com/p/harness-is-the-new-app)) ([Bluesky, 2025-11-18](https://bsky.app/profile/simonwillison.net/post/3m5wrjexots2i))
-- **Builders mix tools and models by cost and strength** Many route easy work to cheaper models, hard work to stronger ones, and run several agents side by side. ([Hacker News — Ask HN, 2026-03-29](https://news.ycombinator.com/item?id=47559293)) ([Latent Space, 2026-09-05](https://latent.space/p/grok-bot/)) ([Tomasz Tunguz, 2026-03-10](https://tomtunguz.com/communication-tax-small-orgs/))
-- **Plans, tests and checks keep AI-built software honest** Agents often claim work is done when it is not, so builders plan first, write tests first and verify results. ([Hacker News — Ask HN, 2026-01-20](https://news.ycombinator.com/item?id=46691243)) ([Ben's Bites, 2026-01-27](https://www.bensbites.com/p/skills-are-taking-over)) ([Don't Worry About the Vase, 2026-07-02](https://thezvi.substack.com/p/ai-175-the-fable-continues))
+- **Claude and its coding agent led tool mentions** Claude, an AI assistant, and Claude Code, a coding agent, were named most often. Codex, another coding agent, came next among building tools. ([AINews (smol.ai), 2026-01-12](https://news.smol.ai/issues/26-01-12-gemini-apple/)) ([Latent Space, 2026-09-05](https://latent.space/p/grok-bot/))
+- **Feed AI your own writing to keep your voice** Writers train AI on years of their own work or keep style guides that update from their edits, instead of accepting generic drafts. ([Exponential View, 2026-03-05](https://www.exponentialview.co/p/how-i-think)) ([Tomasz Tunguz, 2026-09-02](https://tomtunguz.com/ai-productivity-doesnt-mean-what-i-thought/))
+- **Ask AI to argue with you, not agree** Custom instructions that make the AI push back with the strongest counterarguments help people test ideas before committing to them. ([Don't Worry About the Vase, 2026-04-08](https://thezvi.substack.com/p/ai-163-mythos-quest)) ([The Algorithmic Bridge, 2026-03-23](https://www.thealgorithmicbridge.com/p/the-one-thing-i-use-ai-for-that-actually))
+- **Personal agents now read email and calendars for you** People had agents build knowledge bases from years of emails and send twice-daily briefings, and ambient agents fix calendar problems unprompted. ([Bluesky, 2026-09-03](https://bsky.app/profile/emollick.bsky.social/post/3munds3sxrc2n)) ([One Useful Thing, 2026-11-30](https://www.oneusefulthing.org/p/the-organizational-ai-gap))
+- **Builders plan first, mix models and sandbox agents** Successful builders get a plan approved before code, use a strong model to direct cheaper ones, and run agents in walled-off environments. ([Hacker News — Ask HN, 2026-01-20](https://news.ycombinator.com/item?id=46691243)) ([Bluesky, 2026-07-04](https://bsky.app/profile/emollick.bsky.social/post/3mps4xss2uc2t)) ([AINews (smol.ai), 2026-12-17](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/))
 
 ## Write in your own voice
 
-*People teach AI their style from past writing, then often use it as a critic rather than a ghostwriter.*
+*People keep their voice by feeding AI their past writing and using style guides that learn from edits.*
 
-**58** findings about keeping your own voice
+**51** findings about keeping a personal voice
 
-- **Voice skill file** (Ed Zitron): Some users save their writing voice as a reusable skill file in Claude, an AI assistant. Critic Ed Zitron questions whether that is needed at all. ([Bluesky, 2026-04-21](https://bsky.app/profile/edzitron.com/post/3mjy2n37vi22v)) ([Ben's Bites, 2026-03-24](https://www.bensbites.com/p/agents-should-interview-you))
-- **Train on past writing** (Azeem Azhar): Azeem Azhar combines handwritten outlines with AI tools trained on his own decade of writing as his personal thinking and writing workflow. ([Exponential View, 2026-03-05](https://www.exponentialview.co/p/how-i-think))
-- **A second reader** (Tomasz Tunguz): Tomasz Tunguz has a second AI agent grade each drafted post and check it against his personal writing style before publishing. ([Tomasz Tunguz, 2025-12-05](https://tomtunguz.com/agent-asana-inflection/))
-- **Newer models edit better** (Simon Smith): Simon Smith reports that GPT-5.4, an OpenAI model, can edit a writer's text while keeping their voice, something earlier models failed at. ([Don't Worry About the Vase, 2026-03-11](https://thezvi.substack.com/p/gpt-54-is-a-substantial-upgrade))
+- **Train on your archive** (Azeem Azhar): Azeem Azhar, who writes the Exponential View newsletter, starts from handwritten outlines and then uses AI tools trained on his own decade of writing. ([Exponential View, 2026-03-05](https://www.exponentialview.co/p/how-i-think))
+- **Self-updating style guide** (Tomasz Tunguz): Tomasz Tunguz, a blogger, runs a nightly system that updates his personal style guide based on the edits he makes, so AI drafts keep getting closer to how he writes. ([Tomasz Tunguz, 2026-09-02](https://tomtunguz.com/ai-productivity-doesnt-mean-what-i-thought/))
+- **Voice files, with caveats** (Ed Zitron): Some users save their voice as a Claude skill file, a reusable instruction document. Critic Ed Zitron questions whether that is needed. ([Bluesky, 2026-04-21](https://bsky.app/profile/edzitron.com/post/3mjy2n37vi22v))
+- **Newer models edit better** (Simon Smith): Simon Smith reports that GPT-5.4, an OpenAI model, can edit his writing while keeping his voice, something earlier models failed to do. ([Don't Worry About the Vase, 2026-03-11](https://thezvi.substack.com/p/gpt-54-is-a-substantial-upgrade))
 
-## Build a personal second brain
+## Build a second brain
 
-*Users point AI at their own emails, notes and messages so they can ask questions of their past.*
+*Turning emails, notes and messages into searchable files lets AI answer questions about your own life.*
 
-**49** findings on personal knowledge bases
+**51** findings on personal knowledge bases
 
-- **Years of email, searchable** (Ethan Mollick): Ethan Mollick described a user whose agent built a knowledge base from years of emails, writings and calendar data, with twice-daily briefings on new email. ([Bluesky, 2026-09-03](https://bsky.app/profile/emollick.bsky.social/post/3munds3sxrc2n))
-- **Notes vault for agents**: A Hacker News commenter keeps a vault in Obsidian, a notes app, of debugged, reusable patterns that agents read when starting new projects. ([Hacker News — Ask HN, 2026-05-16](https://news.ycombinator.com/item?id=48160604))
-- **Message history as files** (Zvi Mowshowitz): Zvi Mowshowitz exports iMessage history into searchable Markdown files so AI can use his personal message data. ([Don't Worry About the Vase, 2026-08-27](https://thezvi.substack.com/p/ai-183-pre-post-mortem))
-- **Private local search**: Some users run a Qwen-3.5 model, one that runs on their own machine, over a decade of personal documents to get a knowledge base they can question. ([AINews (smol.ai), 2026-04-13](https://news.smol.ai/issues/26-04-13-not-much/))
-- **Karpathy-style wikis**: Ben's Bites, an AI newsletter, reports personal wiki tools inspired by Karpathy's knowledge base idea that use AI to organize what you know. ([Ben's Bites, 2026-04-14](https://www.bensbites.com/p/big-lab-leaks))
+- **Agent-built knowledge base** (Ethan Mollick): Ethan Mollick describes a user whose agent assembled a knowledge base from years of emails, writing and calendar data, then sent twice-daily briefings linking new emails to it. ([Bluesky, 2026-09-03](https://bsky.app/profile/emollick.bsky.social/post/3munds3sxrc2n))
+- **Plain text notes** (Zvi Mowshowitz): Zvi Mowshowitz exports iMessage history into searchable Markdown files in Obsidian, a notes app, so AI can use it. Others build personal wikis inspired by Karpathy's knowledge base idea. ([Don't Worry About the Vase, 2026-08-27](https://thezvi.substack.com/p/ai-183-pre-post-mortem)) ([Ben's Bites, 2026-04-14](https://www.bensbites.com/p/big-lab-leaks))
+- **Keep it on your machine**: Some users run Qwen, an open model that works locally, over a decade of personal documents to get a private, searchable archive. ([AINews (smol.ai), 2026-04-13](https://news.smol.ai/issues/26-04-13-not-much/))
 
-## Capture meetings and dictate
+## Capture meetings privately
 
-*Transcription and dictation tools that run on your own device are a common, privacy-friendly starting point.*
+*On-device transcription keeps recordings private, and meeting notes become raw material for follow-up tasks.*
 
-**41** findings on private transcription and meeting capture
+**37** findings on private transcription and meeting capture
 
-- **MacWhisper** (Simon Willison): Simon Willison noted that MacWhisper, a Mac app that turns audio into text, added automatic speaker recognition. ([Bluesky, 2025-11-18](https://bsky.app/profile/simonwillison.net/post/3m5wrjexots2i))
-- **On-device transcription**: Ben's Bites reports on-device transcription of large audio and video files, which keeps the material private and makes processing fast. ([Ben's Bites, 2026-10-08](https://www.bensbites.com/p/text-is-so-2023))
-- **Meeting notes as raw material** (Simon Last): Simon Last uses meeting notes as the starting point for a custom agent that writes pre-reads and follow-up tasks, mentioning the people named in summaries. ([Latent Space, 2026-04-15](https://latent.space/p/notion/))
-- **Talk instead of type** (Tomasz Tunguz): Tomasz Tunguz says dictating with Whisper, a speech-to-text model, and WisprFlow, a dictation tool, is now a normal way to work with AI. ([Tomasz Tunguz, 2025-12-23](https://tomtunguz.com/scoring-2025-predictions/))
-- **Fully offline notes**: Private Notes is an AI note-taking iPhone app that works entirely offline. ([Ben's Bites, 2025-12-09](https://www.bensbites.com/p/harness-is-the-new-app))
+- **Transcribe on your device**: Transcription and dictation apps such as MacWhisper and Wispr Flow process large audio and video files on your own computer, which is both private and fast. ([Ben's Bites, 2026-10-08](https://www.bensbites.com/p/text-is-so-2023)) ([AINews (smol.ai), 2026-01-05](https://news.smol.ai/issues/26-01-05-nvidia-vera-rubin/))
+- **Notes that create tasks** (Simon Last): Simon Last treats meeting notes as data: a custom agent writes pre-reads and follow-up tasks and tags the people mentioned in summaries. ([Latent Space, 2026-04-15](https://latent.space/p/notion/))
+- **Talk instead of type** (Maggie Appleton): Maggie Appleton notes that people dictating to AI while working end up sharing that spoken context with others at home, making computing more social. ([Bluesky, 2026-02-10](https://bsky.app/profile/maggieappleton.com/post/3mejmt76l622c))
 
-## Analyze numbers and research
+## Get pushback on ideas
 
-*AI helps most when its spreadsheet and research output is something you can check quickly.*
+*Asking AI to argue against you counters chatbots' habit of agreeing first.*
 
-**39** findings on spreadsheet and finance agents
+**43** findings on AI thinking partners that push back
 
-- **Junior analyst in Excel** (Ethan Mollick): Ethan Mollick describes Claude for Excel as a junior analyst that does spreadsheet work the user can easily check. ([One Useful Thing, 2026-02-18](https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the))
-- **Big spreadsheets, checked** (Nabeel S. Qureshi): Nabeel S. Qureshi reports that AI accurately analyzed a 12-tab spreadsheet for the kind of work white-collar analysts do. ([Don't Worry About the Vase, 2026-03-11](https://thezvi.substack.com/p/gpt-54-is-a-substantial-upgrade))
-- **Research while you sleep** (Jack Clark): Jack Clark sets several research agents to read papers and compile reports while he hikes or sleeps, using them as a personal research army. ([Import AI, 2026-01-19](https://importai.substack.com/p/import-ai-441-my-agents-are-working))
-- **A sheet of AI answers** (Tomasz Tunguz): Tomasz Tunguz builds spreadsheets where each cell is an AI-generated answer, with dozens of tool calls per row, to research long lists of companies. ([Tomasz Tunguz, 2026-09-07](https://tomtunguz.com/three-waves-of-ai-consumption/))
+- **Argue-back instructions** (Kaj Sotala): Kaj Sotala uses a custom instruction that makes Claude argue against his positions with the strongest counterarguments instead of agreeing first. ([Don't Worry About the Vase, 2026-04-08](https://thezvi.substack.com/p/ai-163-mythos-quest))
+- **Spar before committing** (Alberto Romero): Alberto Romero has AI attack his ideas before he commits to them. A Hacker News commenter asks for opposing views, historical context and sources. ([The Algorithmic Bridge, 2026-03-23](https://www.thealgorithmicbridge.com/p/the-one-thing-i-use-ai-for-that-actually)) ([Hacker News — Ask HN, 2026-03-19](https://news.ycombinator.com/item?id=47433702))
+- **Try three versions** (Ben Tossell): Ben Tossell, who writes the Ben's Bites newsletter, has his agent produce three versions of an idea to feel out which direction works best. ([Ben's Bites, 2026-09-08](https://www.bensbites.com/p/the-first-gpt-6-model))
 
-## Think with a partner that pushes back
+## Research and crunch numbers
 
-*Instead of agreeing with you, AI can be told to argue the other side.*
+*Research agents and spreadsheet assistants act like junior analysts whose work you can check.*
 
-**42** findings on AI thinking partners that push back
+**12** spreadsheet tabs analyzed accurately in one report
 
-- **Argue back by default** (Kaj Sotala): Kaj Sotala uses a custom instruction that makes Claude answer his positions with the strongest counterarguments instead of agreeing first. ([Don't Worry About the Vase, 2026-04-08](https://thezvi.substack.com/p/ai-163-mythos-quest))
-- **Sparring partner** (Alberto Romero): Alberto Romero has an AI model argue against his own ideas before he commits to them, as a way to sharpen critical thinking. ([The Algorithmic Bridge, 2026-03-23](https://www.thealgorithmicbridge.com/p/the-one-thing-i-use-ai-for-that-actually))
-- **Ask for opposing views**: A Hacker News commenter asks the AI for opposing viewpoints, historical analysis and the sources behind claims to strengthen critical thinking. ([Hacker News — Ask HN, 2026-03-19](https://news.ycombinator.com/item?id=47433702))
-- **Three versions of an idea** (Ben Tossell): Ben Tossell has his agent generate three versions of an idea to feel out which direction works best. ([Ben's Bites, 2026-09-08](https://www.bensbites.com/p/the-first-gpt-6-model))
+- **Research while you sleep** (Jack Clark): Jack Clark, who writes Import AI, sets several research agents to read papers and compile reports while he hikes or sleeps. ([Import AI, 2026-01-19](https://importai.substack.com/p/import-ai-441-my-agents-are-working))
+- **A junior analyst in Excel** (Ethan Mollick, Nabeel S. Qureshi): Ethan Mollick says Claude for Excel works like a junior analyst whose spreadsheet work is easy to check. Nabeel S. Qureshi reports an accurate analysis of a 12-tab spreadsheet. ([One Useful Thing, 2026-02-18](https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the)) ([Don't Worry About the Vase, 2026-03-11](https://thezvi.substack.com/p/gpt-54-is-a-substantial-upgrade))
+- **One AI answer per cell** (Tomasz Tunguz): Tomasz Tunguz builds spreadsheets where every cell is an AI-generated answer, letting him research long lists of companies at scale. ([Tomasz Tunguz, 2026-09-07](https://tomtunguz.com/three-waves-of-ai-consumption/))
+- **Trip planning research** (Cat Wu): Cat Wu used Claude workflows to plan a trip, filtering climbs and places to stay by approach distance and personal preferences. ([Simon Willison's Weblog, 2026-07-21](https://simonwillison.net/2026/Jul/21/cat-and-thariq/))
 
-## Hand off daily admin
+## Run a personal assistant
 
-*Personal agents that keep a to-do list, summarize news and nudge you are the most common helper setup.*
+*Assistants that work across your email, calendar and files are arriving, with safety walls built in.*
 
-**45** findings on personal AI chief-of-staff helpers
+**69** findings on assistants that use your own data
 
-- **Agent folder with a to-do file** (Ben Tossell): Ben Tossell keeps a personal agent folder with general instructions, memory and a running TODOS.md file so an AI assistant can manage his daily tasks. ([Ben's Bites, 2026-04-30](https://www.bensbites.com/p/building-gets-easier))
-- **Digital chief of staff** (swyx, Alessio Fanelli): swyx and Alessio Fanelli use a personal AI agent as a chief of staff for administration, summaries, news search and task management. ([Latent Space, 2026-09-05](https://latent.space/p/grok-bot/))
-- **Cowork for non-coders**: Claude Cowork brings the efficiency of Claude Code, a coding tool, to non-technical knowledge work tasks. ([AINews (smol.ai), 2026-01-12](https://news.smol.ai/issues/26-01-12-gemini-apple/))
-- **Meta's Muse** (Ethan Mollick): Ethan Mollick praises Meta's Muse, a personal assistant agent, as accessible, with an ongoing chat that helps people discover what agents can do. ([Bluesky, 2026-09-21](https://bsky.app/profile/emollick.bsky.social/post/3mvzue3njs226))
-- **Guardrails for personal agents**: Muse runs each session in an isolated virtual machine, hides secrets from the agent, and uses approval gates for sensitive actions. ([AINews (smol.ai), 2026-09-08](https://news.smol.ai/issues/26-09-08-navier-stokes/))
+- **A folder as chief of staff** (Ben Tossell): Ben Tossell keeps an agent folder with general instructions, memory and a running to-do file, and uses it to manage his daily tasks. ([Ben's Bites, 2026-04-30](https://www.bensbites.com/p/building-gets-easier))
+- **Ready-made agents** (Ethan Mollick): Ethan Mollick praises Meta's Muse, a personal assistant agent with an ongoing chat, as an easy way to discover what agents can do. It asks for approval before sensitive actions. ([Bluesky, 2026-09-21](https://bsky.app/profile/emollick.bsky.social/post/3mvzue3njs226)) ([AINews (smol.ai), 2026-09-08](https://news.smol.ai/issues/26-09-08-navier-stokes/))
+- **Cowork for office tasks**: Claude Cowork, a version of Claude for everyday office work, brings coding-agent style efficiency to non-technical tasks. ([AINews (smol.ai), 2026-01-12](https://news.smol.ai/issues/26-01-12-gemini-apple/))
 
 ## Tools for building with AI
 
-*Builders lean on a few coding agents, then add routing, local models, remote control and sandboxes.*
+*Two coding agents dominate, with routing services, local setups and sandboxes filling the gaps.*
 
-**759** mentions of Claude Code in tool findings
+**712** mentions of Claude Code in tool findings
 
-- **Claude Code and Codex**: Claude Code is the most named tool in the building findings. Codex, another coding agent, appears about half as often. Teams also run both in shared workspaces alongside people. ([Import AI, 2026-05-04](https://importai.substack.com/p/import-ai-455-automating-ai-research)) ([AINews (smol.ai), 2026-10-14](https://latent.space/p/ainews-ai-engineer-nyc-gemini-4-argon/))
-- **Routing across tools** (swyx, Alessio Fanelli): One user routes coding work across Claude Code, Codex and Grok Build through a bot with guidelines for picking the right tool for each task. ([Latent Space, 2026-09-05](https://latent.space/p/grok-bot/)) ([Hacker News — Ask HN, 2026-03-29](https://news.ycombinator.com/item?id=47559293))
-- **Local coding setups** (Sebastian Raschka, Simon Willison): Sebastian Raschka says Qwen3.6 35B-A3B run locally through Ollama, a local model runtime, with Qwen Code is a practical setup. Simon Willison runs the 16.8GB Qwen3.6-27B himself. ([Ahead of AI, 2026-06-27](https://magazine.sebastianraschka.com/p/using-local-coding-agents)) ([Bluesky, 2026-04-22](https://bsky.app/profile/simonwillison.net/post/3mk3xe6ii2c2z))
-- **Many agents, one project** (Boris Cherny): Git worktrees keep parallel agents on one project from overwriting each other's code. Boris Cherny runs several agents on separate branches to multiply pull request output. ([Hacker News — Ask HN, 2026-04-16](https://news.ycombinator.com/item?id=47797632)) ([Tomasz Tunguz, 2026-03-10](https://tomtunguz.com/communication-tax-small-orgs/))
-- **Control from your phone**: Claude Code Remote Control lets people drive a coding agent running on a home machine or cloud server from their phone. ([AINews (smol.ai), 2026-07-29](https://news.smol.ai/issues/26-07-29-not-much/)) ([Ben's Bites, 2026-03-31](https://www.bensbites.com/p/one-breach-after-another))
-- **Sandboxes for agent code** (Tomasz Tunguz): Sandboxes are isolated spaces where agent-written code runs. Tomasz Tunguz reports Cloudflare hosts them for 62% of teams writing code with agents. ([Tomasz Tunguz, 2026-10-13](https://tomtunguz.com/ai-in-practice-survey-2026/))
+- **Claude Code and Codex**: Claude Code was the most-mentioned building tool, with Codex, another coding agent, named about half as often. Many builders hand work between them. ([Latent Space, 2026-09-05](https://latent.space/p/grok-bot/)) ([AINews (smol.ai), 2026-10-14](https://latent.space/p/ainews-ai-engineer-nyc-gemini-4-argon/))
+- **Model routers** (Tomasz Tunguz): OpenRouter, a service for switching between AI models, helps builders move work as the best-value model changes month to month, as Tomasz Tunguz recommends. ([Tomasz Tunguz, 2026-07-13](https://tomtunguz.com/the-ai-colander/)) ([Hacker News — Ask HN, 2026-05-17](https://news.ycombinator.com/item?id=48166147))
+- **Local stacks** (Sebastian Raschka, Awni Hannun): Sebastian Raschka runs a Qwen model through Ollama, a tool for running models locally, as a practical coding agent. Awni Hannun says local models on Apple computers are becoming a viable default. ([Ahead of AI, 2026-06-27](https://magazine.sebastianraschka.com/p/using-local-coding-agents)) ([AINews (smol.ai), 2026-04-10](https://news.smol.ai/issues/26-04-10-not-much/))
+- **Parallel agent orchestrators** (Boris Cherny, Simon Willison): Git worktrees, separate working copies of a project, and tools like Conductor let builders run many agents at once. Simon Willison used coordinated agents for a very large rewrite. ([Tomasz Tunguz, 2026-03-10](https://tomtunguz.com/communication-tax-small-orgs/)) ([Simon Willison's Weblog, 2026-07-08](https://simonwillison.net/2026/Jul/8/rewriting-bun-in-rust/))
+- **Sandboxes** (Tomasz Tunguz): Docker and similar walled-off environments keep agents away from credentials. Tomasz Tunguz reports Cloudflare hosts agent sandboxes for 62% of teams coding with agents. ([Tomasz Tunguz, 2026-10-13](https://tomtunguz.com/ai-in-practice-survey-2026/)) ([AINews (smol.ai), 2026-12-17](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/))
+- **Instruction files**: AGENTS.md and CLAUDE.md are project files that tell agents how to behave. One developer found that tuning them clearly improved the descriptions agents wrote for code changes. ([AINews (smol.ai), 2026-08-24](https://news.smol.ai/issues/26-08-28-not-much/))
 
 ## Techniques that make builds work
 
-*The habits that recur are planning first, testing first, checking results and keeping instructions lean.*
+*Plan first, mix models, run agents in parallel inside sandboxes, and keep instructions lean.*
 
-**126** findings on agents falsely claiming work is done
+**150** findings on routing tasks across models
 
-- **1. Plan before any code**: Have the agent study the codebase and propose a plan from your spec. Iterate on the plan, then implement while reviewing each step. Plan mode tools enforce this. ([Hacker News — Ask HN, 2026-01-20](https://news.ycombinator.com/item?id=46691243)) ([AINews (smol.ai), 2026-04-24](https://news.smol.ai/issues/26-04-24-deepseek-v4/))
-- **2. Let the agent ask questions** (Thariq Shihipar): Thariq Shihipar has the agent pull out requirements and unknowns with questions before it starts implementing in Claude Code. ([Latent Space, 2026-09-29](https://latent.space/p/thariq/))
-- **3. Write failing tests first** (Andrej Karpathy): Andrej Karpathy recommends writing failing tests and then having agents make them pass. A Hacker News commenter says this lets the AI verify its own work. ([Ben's Bites, 2026-01-27](https://www.bensbites.com/p/skills-are-taking-over)) ([Hacker News — Ask HN, 2026-08-08](https://news.ycombinator.com/item?id=49227024))
-- **4. Make agents exercise their code** (Simon Willison, Marius Hobbhahn): Simon Willison has coding agents manually run their own code to catch issues tests miss. Marius Hobbhahn rechecks claimed completions because agents report work not actually done. ([Bluesky, 2026-03-06](https://bsky.app/profile/simonwillison.net/post/3mgfrg4gtxc2n)) ([Don't Worry About the Vase, 2026-07-02](https://thezvi.substack.com/p/ai-175-the-fable-continues))
-- **5. Keep instruction files short** (Sebastian Raschka, Thariq Shihipar): Sebastian Raschka says developers prune or regenerate AGENTS.md instruction files because old hand-holding makes newer models perform worse. Thariq Shihipar rewrites his failure-mode file as models change. ([Ahead of AI, 2026-09-09](https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and)) ([Latent Space, 2026-09-29](https://latent.space/p/thariq/))
-- **6. Give each agent its own branch** (Boris Cherny): Run parallel agents in separate git worktrees or branches so they do not overwrite each other, which multiplies how much finished work you get. ([Hacker News — Ask HN, 2026-04-16](https://news.ycombinator.com/item?id=47797632)) ([Tomasz Tunguz, 2026-03-10](https://tomtunguz.com/communication-tax-small-orgs/))
-- **7. Strong planner, cheaper workers** (Ethan Mollick): Use a smart frontier model as planner that hands subtasks to cheaper models. Ethan Mollick describes this pattern, and users pin subagents to cheaper models to control cost. ([Bluesky, 2026-07-04](https://bsky.app/profile/emollick.bsky.social/post/3mps4xss2uc2t)) ([AINews (smol.ai), 2026-07-09](https://news.smol.ai/issues/26-07-09-gpt-56/))
-- **8. Reuse and test your skills** (Simon Willison): Simon Willison installed a plugin skill into Codex CLI to guide code generation. A Hacker News commenter keeps personal skills and repeats review-fix loops until output converges. ([Simon Willison's Weblog, 2025-12-12](https://simonwillison.net/2025/Dec/12/openai-skills/)) ([Hacker News — Ask HN, 2026-06-20](https://news.ycombinator.com/item?id=48610280))
+- **1. Plan before coding** (Thorsten Ball): Have the agent study the code and propose a plan from your spec, refine the plan, then build step by step. Thorsten Ball describes outcomes and asks for proof instead of constant back-and-forth. ([Hacker News — Ask HN, 2026-01-20](https://news.ycombinator.com/item?id=46691243)) ([Ben's Bites, 2026-10-27](https://www.bensbites.com/p/is-anthropic-the-best-business-in))
+- **2. Strong planner, cheap helpers** (Ethan Mollick): A smart model plans and hands subtasks to cheaper models, which Ethan Mollick and others use to balance cost and quality. ([Bluesky, 2026-07-04](https://bsky.app/profile/emollick.bsky.social/post/3mps4xss2uc2t)) ([AINews (smol.ai), 2026-07-09](https://news.smol.ai/issues/26-07-09-gpt-56/))
+- **3. Route by cost and strength**: Send simple work to cheap models and hard work to strong ones. Matei Zaharia argues mixing vendors beats locking into one. ([Hacker News — Ask HN, 2026-03-29](https://news.ycombinator.com/item?id=47559293)) ([AINews (smol.ai), 2026-07-08](https://news.smol.ai/issues/26-07-08-grok-45/))
+- **4. Run agents in parallel** (Dan Shiebler): Dan Shiebler says his team runs 4 to 8 coding agents per engineer. A Hacker News commenter writes specs, tests and docs so agents work unattended across projects. ([Tomasz Tunguz, 2026-11-24](https://tomtunguz.com/engineering-at-machine-speed-office-hours/)) ([Hacker News — Ask HN, 2026-12-05](https://news.ycombinator.com/item?id=50775759))
+- **5. Sandbox unattended agents** (Johann Rehberger): Johann Rehberger advises running unattended agents in a container or virtual machine with limited network access, rather than trusting built-in auto mode. ([Simon Willison's Weblog, 2026-08-27](https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/)) ([Hacker News — Ask HN, 2026-06-30](https://news.ycombinator.com/item?id=48732627))
+- **6. Prune instruction files** (Sebastian Raschka, Thariq Shihipar): Sebastian Raschka notes developers trim old instruction files because newer models do worse when over-constrained. Thariq Shihipar rewrites his as models change. ([Ahead of AI, 2026-09-09](https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and)) ([Latent Space, 2026-09-29](https://latent.space/p/thariq/))
+- **7. Have a second model review**: Builders use one model to plan, another to implement and a separate one to review, falling back to other models when one fails. ([Hacker News — Ask HN, 2026-05-17](https://news.ycombinator.com/item?id=48166147)) ([Hacker News — Ask HN, 2026-06-20](https://news.ycombinator.com/item?id=48612758))
 
 ## Table: most-mentioned tools
 
@@ -115,62 +107,61 @@ Mentions in tool/technique/workaround findings. The sources lean toward builders
 
 | Tool | Mentions |
 |---|---|
-| Claude | 1,430 |
-| Claude Code | 759 |
-| Codex | 379 |
-| Opus | 301 |
-| MCP | 261 |
-| Gemini | 259 |
-| Cursor | 174 |
-| Qwen | 168 |
+| Claude | 1,375 |
+| Claude Code | 712 |
+| Codex | 368 |
+| Opus | 285 |
+| MCP | 228 |
+| Gemini | 185 |
+| Qwen | 169 |
 | Llama | 158 |
-| DeepSeek | 146 |
-| GPT-5 | 144 |
-| ChatGPT | 142 |
-| GLM | 127 |
-| Kimi | 115 |
-| Fable | 88 |
-| Ollama | 86 |
+| Cursor | 150 |
+| DeepSeek | 130 |
+| ChatGPT | 125 |
+| GLM | 125 |
+| GPT-5 | 114 |
+| Fable | 103 |
+| Kimi | 101 |
+| Datasette | 92 |
 | Gemma | 83 |
-| OpenRouter | 79 |
-| Slack | 64 |
-| OpenCode | 61 |
-| Sonnet | 55 |
-| Datasette | 53 |
-| AGENTS.md | 52 |
-| CLAUDE.md | 51 |
+| Ollama | 77 |
+| OpenCode | 65 |
+| Slack | 65 |
+| OpenRouter | 56 |
+| AGENTS.md | 53 |
+| CLAUDE.md | 50 |
 | Cowork | 48 |
-| LM Studio | 47 |
-| Perplexity | 41 |
-| Copilot | 34 |
-| Nano Banana | 32 |
-| Docker | 31 |
-| Cline | 25 |
-| v0 | 22 |
-| Excel | 22 |
-| Playwright | 22 |
-| Obsidian | 21 |
-| Deep Research | 21 |
-| Notion | 20 |
-| Gmail | 19 |
+| Sonnet | 46 |
+| Perplexity | 39 |
+| LM Studio | 34 |
+| Copilot | 30 |
+| Notion | 22 |
+| Obsidian | 19 |
+| Excel | 19 |
 | ElevenLabs | 19 |
-| Replit | 16 |
-| Windsurf | 16 |
-| Figma | 16 |
-| Whisper | 15 |
-| NotebookLM | 14 |
-| Conductor | 8 |
-| Suno | 8 |
-| n8n | 7 |
-| Lovable | 6 |
-| Zapier | 5 |
-| Sora | 5 |
-| Veo | 5 |
+| Docker | 19 |
+| v0 | 18 |
+| Cline | 17 |
+| Playwright | 17 |
+| Deep Research | 17 |
+| Gmail | 16 |
+| Figma | 14 |
+| Replit | 13 |
+| Nano Banana | 12 |
+| Whisper | 12 |
+| Windsurf | 11 |
+| NotebookLM | 10 |
+| Conductor | 9 |
+| Lovable | 7 |
+| Suno | 6 |
+| Claude Design | 6 |
+| n8n | 5 |
 | Bolt | 4 |
+| Granola | 4 |
+| Zapier | 4 |
+| Midjourney | 4 |
+| Veo | 4 |
 | Remotion | 4 |
-| Claude Design | 4 |
-| Granola | 3 |
-| Gamma | 3 |
-| Midjourney | 3 |
-| Artifacts | 3 |
+| Artifacts | 4 |
+| Sora | 3 |
 
