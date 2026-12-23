@@ -195,3 +195,9 @@ Use `.venv/bin/python` (create with `python3 -m venv .venv && .venv/bin/pip inst
    checks the key before fetching; failed sources listed in the PR body (big-six flagged); fetch window =
    max(40 days, back to newest finding + 3 days) so a missed month leaves no gap. Unknown until a GitHub dry run:
    whether Substack's RSS also refuses GitHub's machines.
+28. 2026-12-23 DONE on the Mac (owner OK'd ~$2.25): `src.monthly --yes` after the owner made a NEW API key (old .env key
+   gave 401 invalid x-api-key; nothing charged then). 301 new posts -> 2,481 findings (2,359 themed); findings.csv now
+   32,620 rows; page window 2025-12-23..2026-12-23 (28,537 findings). Cost $1.93 (est $2.25). TOTAL SPEND $26.87 of $40.
+   Audit clean (428 citations valid, numbers match, no source-count slip, trend words match verdicts); only hand fix
+   "Dean Ball" -> "Dean W. Ball". Jobs debate fell out of the top 10, so bubble is debate 1; new debate: commoditization.
+   og.png regenerated. GitHub Actions secret still unverified (proxy hides Actions settings); next auto run 2027-01-02.
